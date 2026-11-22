@@ -1,0 +1,16 @@
+# Vivado / Vitis temporary files and logs
+*.jou
+*.log
+*.str
+.Xil/
+hd_visual/
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary editor files
+*~
+*.swp
+*.bak
