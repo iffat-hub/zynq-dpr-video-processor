@@ -1,7 +1,7 @@
 # Real-Time Video Effect Processing via Dynamic Partial Reconfiguration on Zynq-7000 FPGA
 
-**Course:** CS G553 Reconfigurable Computing — Mini-Project  
-**Group:** G8 | **Section:** P1  
+ CS G553 Reconfigurable Computing — Project  
+
 **Authors:**  
 - **Iffat S.** (2024A3PS0492H)  
 - **Kaushik Varma Viswaraju** (2024AAPS0435H)  
